@@ -263,7 +263,3 @@ MySQL Database
 Developed as a **real-world problem-solving mini project** using **Java Servlet Technology and MySQL Database**.
 
 ---
-
-# ⭐ If You Like This Project
-
-Give this repository a ⭐ on GitHub.
